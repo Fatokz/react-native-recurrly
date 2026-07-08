@@ -1,9 +1,8 @@
+import { SafeAreaView } from "@/components/SafeAreaView";
 import "@/global.css";
 import { Link } from "expo-router";
 import { StatusBar, Text } from "react-native";
-import { styled } from "nativewind";
-import { SafeAreaView as RNSafeAreaView, SafeAreaProvider } from "react-native-safe-area-context";
-const SafeAreaView = styled(RNSafeAreaView)
+import { SafeAreaProvider } from "react-native-safe-area-context";
 
 
 export default function App() {
@@ -12,7 +11,7 @@ export default function App() {
       <StatusBar barStyle={"default"} />
       <SafeAreaView className="flex-1 p-5 bg-background">
         <Text className="text-xl font-bold text-success">
-          Welcome to Nativewind!  
+          Welcome to Nativewind!
         </Text>
         <Link href="/onboarding" className="mt-4 rounded bg-primary text-white p-4">Go to Onboarding</Link>
         <Link href="/(auth)/sign-in" className="mt-4 rounded bg-primary text-white p-4">Go to SignIn</Link>

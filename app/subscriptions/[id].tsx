@@ -1,15 +1,16 @@
+import { Link, useLocalSearchParams } from 'expo-router';
 import React from 'react';
-import { Text, View } from 'react-native';
-import { useLocalSearchParams, Link } from 'expo-router';
+import { Text } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 const SubscriptionDetails = () => {
-    const {id} = useLocalSearchParams<{id: string}>();
+    const { id } = useLocalSearchParams<{ id: string }>();
 
     return (
-        <View>
+        <SafeAreaView style={{ flex: 1 }}>
             <Text>Subscription Details: {id}</Text>
             <Link href="/">Go Back </Link>
-        </View>
+        </SafeAreaView>
     )
 }
 

@@ -1,8 +1,7 @@
-import { styled } from "nativewind";
+import { SafeAreaView } from '@/components/SafeAreaView';
 import React from 'react';
 import { Text, View } from 'react-native';
-import { SafeAreaView as RNSafeAreaView, SafeAreaProvider } from "react-native-safe-area-context";
-const SafeAreaView = styled(RNSafeAreaView)
+import { SafeAreaProvider } from "react-native-safe-area-context";
 
 const Subscriptions = () => {
   return (

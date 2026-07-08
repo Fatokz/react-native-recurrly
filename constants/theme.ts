@@ -1,3 +1,6 @@
+// NOTE: Keep these tokens aligned with the CSS custom properties in global.css.
+// If you update colors or spacing here, update the corresponding --color-* and
+// --spacing-* entries in app/global.css as well.
 export const colors = {
     background: "#fff9e3",
     foreground: "#081126",
@@ -12,6 +15,7 @@ export const colors = {
     subscription: "#8fd1bd",
 } as const;
 
+// NOTE: These spacing values mirror the CSS custom properties in global.css.
 export const spacing = {
     0: 0,
     1: 4,
